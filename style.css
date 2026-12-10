@@ -174,3 +174,22 @@ section[id] { scroll-margin-top: 70px; }
 .policy .card { margin-top: 16px; }
 .policy .card h3 { text-align: left; }
 footer p { margin: 6px 0; }
+
+/* クリア後のお楽しみ：出現するもの（中身はひみつ） */
+.unlocks { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 16px; }
+.unlocks .card { flex: 1 1 280px; max-width: 340px; text-align: center; padding: 22px 16px 18px; }
+.unlock .mark {
+  width: 56px; height: 56px; margin: 0 auto 12px; border-radius: 50%;
+  border: 2px dashed var(--gold); color: var(--gold);
+  font-size: 1.6rem; font-weight: 800; line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+}
+.unlock h3 { font-size: 1.2rem; margin-bottom: 6px; }
+.unlock .cond { margin: 10px 0 0; }
+.unlock .cond span { display: block; color: var(--sub); font-size: 0.8rem; }
+
+/* スマホ：メニュー（4つ）を1行に収める */
+@media (max-width: 420px) {
+  nav ul { gap: 4px; }
+  nav a, nav .soon { padding: 6px 8px; font-size: 0.9rem; }
+}
