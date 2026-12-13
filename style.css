@@ -193,3 +193,7 @@ footer p { margin: 6px 0; }
   nav ul { gap: 4px; }
   nav a, nav .soon { padding: 6px 8px; font-size: 0.9rem; }
 }
+
+/* スペシャルサンクス（thanks.html）：名前を段組みで並べる */
+.card.thanks ul { list-style: none; padding: 0; margin: 0; columns: 3 180px; column-gap: 24px; text-align: center; }
+.card.thanks li { padding: 6px 0; break-inside: avoid; font-weight: 700; }

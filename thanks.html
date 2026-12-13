@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スペシャルサンクス｜MiracleSoccer</title>
+<meta name="description" content="MiracleSoccer のテストに協力してくださった皆さん">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="index.html">Miracle<span>Soccer</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">ゲーム紹介</a></li>
+        <li><a href="howto.html">操作方法</a></li>
+        <li><a href="guide.html">攻略</a></li>
+        <li><a href="afterclear.html">クリア後</a></li>
+      </ul>
+    </nav>
+    <div class="langs"><a class="current" href="thanks.html" lang="ja">日本語</a><a href="en/thanks.html" lang="en">English</a><a href="zh/thanks.html" lang="zh-Hant">繁體中文</a></div>
+  </div>
+</header>
+
+<main class="policy">
+  <div class="page-title">
+    <h1>スペシャルサンクス</h1>
+  </div>
+
+  <section>
+    <p>MiracleSoccer のテストに協力してくださった皆さん、本当にありがとうございます。</p>
+    <div class="card thanks">
+      <ul id="thanks-list"><li>準備中です。</li></ul>
+    </div>
+  </section>
+</main>
+<script>
+// 名前の一覧は thanks.txt（1行に1人。# で始まる行と空行は出さない）。ゲームの Resources/SpecialThanks.txt から Tools/sync_thanks.sh で写す
+fetch('thanks.txt', { cache: 'no-cache' }).then(r => r.ok ? r.text() : '').then(text => {
+  const names = text.split(/\r?\n/).map(s => s.trim()).filter(s => s && !s.startsWith('#'));
+  if (!names.length) return;
+  const ul = document.getElementById('thanks-list');
+  ul.textContent = '';
+  for (const n of names) { const li = document.createElement('li'); li.textContent = n; ul.appendChild(li); }
+}).catch(() => {});
+</script>
+
+<footer>
+  <p>MiracleSoccer（開発中）　画面は開発中のものです。</p>
+  <p><a href="privacy.html">プライバシーポリシー</a>　<a href="thanks.html">スペシャルサンクス</a></p>
+</footer>
+</body>
+</html>
