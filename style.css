@@ -113,6 +113,7 @@ th { color: var(--gold); white-space: nowrap; }
 .table-wrap { overflow-x: auto; }
 
 .note { color: var(--sub); font-size: 0.9rem; }
+.hero .store { margin-top: 16px; }
 .btn {
   display: inline-block; padding: 10px 22px; border-radius: 10px;
   background: var(--green); color: #fff; text-decoration: none; font-weight: 700;
