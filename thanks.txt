@@ -3,3 +3,12 @@
 # ・# で始まる行と空行は出ない。書いた順に並ぶ
 # ・書いたら bash Tools/sync_thanks.sh でサイト（MiracleSoccer-site/thanks.txt）にも写す
 #   ゲームの中はアプリの次の版から、サイトは push するとすぐ変わる
+佐伯
+ネギトロ
+kotogramico
+Keanu
+ryosuke soma
+トモヒロFC
+るか
+しんしん
+Alice
