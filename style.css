@@ -18,7 +18,7 @@ body {
   line-height: 1.75;
 }
 a { color: var(--gold); }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 /* ヘッダー */
 .site-header {
@@ -151,7 +151,11 @@ footer {
 .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; }
 .toc a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-size: 0.9rem; background: var(--panel); }
 .toc a:hover { border-color: var(--gold); }
+/* 見出しへのリンクで飛んだとき、上のメニューに隠れないようにする（狭い画面ではメニューが2〜4段になる） */
 section[id] { scroll-margin-top: 70px; }
+@media (max-width: 800px) { section[id] { scroll-margin-top: 90px; } }
+@media (max-width: 600px) { section[id] { scroll-margin-top: 125px; } }
+@media (max-width: 350px) { section[id] { scroll-margin-top: 165px; } }
 .card ul { margin: 8px 0 0; padding-left: 1.2em; }
 
 /* 縦長・横長の画面写真のならび */
