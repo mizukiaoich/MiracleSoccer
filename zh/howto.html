@@ -58,7 +58,7 @@
       <div class="card">
         <h3>最初要做的事</h3>
         <ol>
-          <li><b>建立俱樂部</b>：決定俱樂部名稱、簡稱與隊徽。</li>
+          <li><b>建立俱樂部</b>：決定俱樂部名稱、簡稱與隊徽。Ver.1.3.0 起也可以選擇<a href="#hometown">家鄉</a>（城鎮的名稱與類型）。</li>
           <li><b>進行賽季準備（7月）</b>：遊戲從7月開始。簽訂贊助合約，並決定是否進行集訓。</li>
           <li><b>決定戰術</b>：「球隊」→「戰術」，先用「自動」決定先發並按「保存」。順便設定自動換人條件會更輕鬆。</li>
           <li><b>決定練習</b>：「球隊」→「練習」，選擇全隊練習項目。</li>
@@ -125,7 +125,7 @@
         <tr><td>球隊</td><td>球員一覽・戰術與陣型・練習・續約・<a href="#family">家族相簿</a></td></tr>
         <tr><td>比賽・大賽</td><td>賽程・聯賽排名・大賽（國內盃・亞洲大賽・世界俱樂部大賽）・和朋友的球隊對戰</td></tr>
         <tr><td>培育・補強</td><td>青訓・轉會・球探・教練</td></tr>
-        <tr><td>俱樂部經營</td><td>收支・月度報告・贊助・強化設施・球場・固定費與預估</td></tr>
+        <tr><td>俱樂部經營</td><td>收支・月度報告・贊助・強化設施・球場・固定費與預估・<a href="#hometown">家鄉</a>・<a href="#kit">球衣</a></td></tr>
         <tr><td>紀錄・其他</td><td>通知・冠軍與目標・年度回顧・俱樂部歷程・成就・<a href="#tournament">球隊資料交換</a>・<a href="#coachcard">總教練名片</a>・設定與存檔</td></tr>
       </table>
     </div>
@@ -272,6 +272,7 @@
       <li><b>支出</b>：球員與職員的年薪、設施費用等。</li>
       <li><b>贊助</b>：合約只能在賽季準備（7月）期間簽訂。</li>
       <li><b>設施</b>：強化練習場與球場等設施，能提升培育與收入。工程需要時間。</li>
+      <li><b>家鄉與球衣</b>（Ver.1.3.0 起）：可以讓俱樂部所在的城鎮成長，也可以自己設計球衣。詳細請看<a href="#hometown">家鄉</a>與<a href="#kit">製作球衣</a>。</li>
     </ul>
     <div class="shots">
       <figure><img src="img/mgmt_finance_v120.png" width="720" height="1080" alt="收支" loading="lazy"><figcaption>收支</figcaption></figure>
@@ -280,6 +281,47 @@
       <figure><img src="img/mgmt_stadium_v120.png" width="720" height="1080" alt="球場" loading="lazy"><figcaption>球場</figcaption></figure>
     </div>
     <p class="note">資金用完就無法補強。注意不要連續虧損。</p>
+  </section>
+
+  <section id="hometown">
+    <h2>家鄉</h2>
+    <p class="note">Ver.1.3.0 起可以遊玩。</p>
+    <ol class="steps">
+      <li><b>決定城鎮。</b>新遊戲可在建立俱樂部時選擇城鎮的名稱與類型。使用現有的存檔時，請到「俱樂部經營」→「家鄉」決定。城鎮會從符合過去戰績的等級開始。</li>
+      <li><b>讓城鎮成長。</b>城鎮會因主場比賽、勝利、奪冠和每月的地區活動而成長（最高 Lv.10），不會縮小。</li>
+      <li><b>選擇新建築。</b>城鎮每次升級，都可以從3項中選擇1項新建築。沒選的建築，下一級還可以再選。</li>
+      <li><b>選擇地區活動。</b>按「選擇本月的地區活動」，從打掃城鎮、足球教室、商店幫手、球迷感謝祭中選擇1項。每到月底，城鎮就會依照活動成長。</li>
+    </ol>
+    <div class="shots">
+      <figure><img src="img/town_setup_v130.png" width="720" height="1080" alt="城鎮的名稱與類型" loading="lazy"><figcaption>城鎮的名稱與類型</figcaption></figure>
+      <figure><img src="img/town_v130.png" width="720" height="1080" alt="成長中的城鎮" loading="lazy"><figcaption>成長中的城鎮</figcaption></figure>
+      <figure><img src="img/town_build_v130.png" width="720" height="1080" alt="選擇新建築" loading="lazy"><figcaption>選擇新建築</figcaption></figure>
+      <figure><img src="img/town_activity_v130.png" width="720" height="1080" alt="地區活動" loading="lazy"><figcaption>地區活動</figcaption></figure>
+    </div>
+    <div class="shots wide">
+      <figure><img src="img/town_wide_v130.jpg" width="1280" height="720" alt="成長到最大的城鎮（Lv.10・橫握的畫面）" loading="lazy"><figcaption>成長到最大的城鎮（Lv.10・橫握的畫面）</figcaption></figure>
+    </div>
+    <p class="note">城鎮的名稱隨時可以更改。在興建該類型專屬的建築之前，都可以更改類型。各建築的效果，以及讓城鎮更快成長的訣竅，請看<a href="guide.html#hometown">攻略</a>。</p>
+  </section>
+
+  <section id="kit">
+    <h2>製作球衣</h2>
+    <p class="note">Ver.1.3.0 起可以遊玩。</p>
+    <ol class="steps">
+      <li>開啟「俱樂部經營」→「球衣」，用上方的分頁選擇主場、客場或GK。</li>
+      <li>從上衣・花紋顏色・衣領與袖口・短褲・球襪・背號中選擇想更改的部分，再從24種顏色中挑選。</li>
+      <li>在下方選擇花紋（18種）・衣領・袖子・號碼字型・胸前文字。胸前可以放上贊助商、城鎮名稱或俱樂部簡稱。</li>
+      <li>按下「決定」後，3D比賽與球員照片中的球衣就會改變。</li>
+    </ol>
+    <div class="shots">
+      <figure><img src="img/kit_v130.png" width="720" height="1080" alt="選擇顏色與花紋" loading="lazy"><figcaption>選擇顏色與花紋</figcaption></figure>
+      <figure><img src="img/kit_chest_v130.png" width="720" height="1080" alt="選擇胸前文字" loading="lazy"><figcaption>選擇胸前文字</figcaption></figure>
+      <figure><img src="img/kit_away_v130.png" width="720" height="1080" alt="客場球衣" loading="lazy"><figcaption>客場球衣</figcaption></figure>
+    </div>
+    <div class="shots wide">
+      <figure><img src="img/kit_match_v130.jpg" width="1280" height="720" alt="穿上自製球衣踢3D比賽" loading="lazy"><figcaption>穿上自製球衣踢3D比賽</figcaption></figure>
+    </div>
+    <p class="note">左右滑動範例球員，就能讓他轉動。客場比賽會穿客場球衣；若與對手的上衣顏色相近，會改穿較容易分辨的球衣。按「恢復原本」，可以回到隊徽配色的球衣。</p>
   </section>
 
   <section>
